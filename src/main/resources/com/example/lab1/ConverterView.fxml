@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="10" alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.lab1.ConverterController">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <TextField fx:id="inputField" promptText="Введите число"/>
+
+    <Button text="Проценты → Коэффициент" onAction="#percentToDecimal" prefWidth="250"/>
+    <Button text="Коэффициент → Проценты" onAction="#decimalToPercent" prefWidth="250"/>
+    <Button text="Проценты → Дробь" onAction="#percentToFraction" prefWidth="250"/>
+    <Button text="Дробь → Проценты" onAction="#fractionToPercent" prefWidth="250"/>
+    <Button text="Коэффициент → Дробь" onAction="#decimalToFraction" prefWidth="250"/>
+    <Button text="Дробь → Коэффициент" onAction="#fractionToDecimal" prefWidth="250"/>
+
+    <Label fx:id="resultLabel" text="Результат появится здесь" style="-fx-font-weight: bold;"/>
+
+</VBox>
